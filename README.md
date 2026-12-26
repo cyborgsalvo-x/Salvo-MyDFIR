@@ -1,5 +1,5 @@
 # Salvo-MyDFIR
-# Hi, I'm kLUK
+# Hi, I'm kluk
 
 **Aspiring Penetration Tester | Ethical Hacking Learner | TryHackMe Student**  
 📍 Nairobi, Kenya
